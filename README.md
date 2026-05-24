@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # StockLock Hub — High-Concurrency Inventory Reservation System
 
 StockLock Hub is a production-ready Inventory Reservation and Logistics Management dashboard built with **Next.js 15+ App Router**, **TypeScript**, **Prisma ORM**, **Tailwind CSS**, and **PostgreSQL**. 
@@ -168,3 +169,6 @@ erDiagram
 
 1. **Redis Locking vs PostgreSQL State Locks**: For ultra-massive scale (millions of requests per second), raw PostgreSQL record locking can accumulate queue lag. Utilizing a distributed lock manager like Redis (Upstash) to validate stock availability before writing to PostgreSQL is the preferred path for extreme traffic. We kept it SQL-native to keep operational costs low and transactions single-source-authoritative.
 2. **WebSocket Real-Time Sync**: In this iteration, stock nodes are updated dynamically during user checkout actions or when the user manually clicks "Poll status". In an enterprise setup, integrating WebSockets or Server-Sent Events (SSE) would stream inventory level updates to browsing operators the split-second a competitor locks stock, avoiding 409 collisions entirely.
+=======
+# allo_health
+>>>>>>> 80c216caec838388463c1a3f23c9074c12273b99
