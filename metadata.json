@@ -1,0 +1,6 @@
+{
+  "name": "Inventory Reservation System",
+  "description": "A production-ready Inventory Reservation System with concurrency control, live countdowns, and direct warehouse stock updates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
